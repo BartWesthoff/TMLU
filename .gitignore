@@ -6,6 +6,12 @@ __pycache__/
 # C extensions
 *.so
 
+# model assignment 2
+assignment2/bert_finetuned-ner/*
+assignment2/bert_finetuned-ner-accelerate/*
+
+
+
 # Distribution / packaging
 .Python
 build/
